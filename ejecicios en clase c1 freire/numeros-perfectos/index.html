@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 números perfectos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        table {
+            border-collapse: collapse;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        th {
+            font-size: 20px;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th colspan="2">Los primeros 4 números perfectos</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <button id="btn_generar">Generar</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <input type="text" id="txt_respuesta" disabled placeholder="Respuesta">
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<script src="./js/ejercicio.js"></script>
+
+</body>
+</html>

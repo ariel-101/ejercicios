@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema inventario</title>
+</head>
+<body>
+    <table borde="2"> 
+        <thead>
+            <tr colopan="2"> Control De Inventario :v </tr>
+            <tr>
+                <td> Dimencion </td>
+                <td> 
+                   <select id="id-select-Dimencion"> 
+                      <option value = "6">6 </option>
+                      <option value = "7">7 </option>
+                      <option value = "8">8 </option>
+                      <option value = "9">9 </option>
+                      <option value = "10">10 </option>
+                   </select>
+                </td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="2" aling="center">
+                    <button id="id-btn-cargar-presios"> Cargar Presios</button>
+                </td>
+            </tr>
+            <tr> 
+                <td> 
+                    <button id="id-btn-presentar">Presentar</button>
+                </td>
+                <td> 
+                    <textarea id="id-txt-presentar" rows="2" readonly></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-calcular"> Calcular Total</button>
+                </td>
+                <td> 
+                    <input type="text" id="id-txt-total" placeholder="0.00" readonly>
+                </td>
+            </tr>
+        </tbody>
+        <tfoot></tfoot>
+    </table>
+    <script type="module" src="./arreglo.js" ></script>
+
+</body>
+</html>
